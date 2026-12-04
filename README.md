@@ -2,16 +2,29 @@
 
 # ⚡ RunWindowsRun
 
-**Optimizador y solucionador de problemas para Windows 10 / 11 — sin tocar los efectos visuales.**
+### Haz que tu Windows vuelva a correr.
 
-Una sola ventana, interruptores claros y todo reversible.
+**Diagnóstico en un clic y 29 ajustes reversibles para que Windows 10 / 11 vaya fluido, sin tocar los efectos visuales.**
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1+-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![License](https://img.shields.io/badge/licencia-MIT-7C5CFF?style=for-the-badge)
 ![Version](https://img.shields.io/badge/versi%C3%B3n-1.1.0-00C2FF?style=for-the-badge)
 
+<img src="docs/diagnostico.png" alt="RunWindowsRun - Diagnóstico" width="860">
 
+</div>
+
+## 💬 Por qué existe
+
+El Explorador que se cuelga, clics que no entran a la primera, un PC con 64 GB de RAM que va a tirones… Casi nunca es "que el PC es viejo": son discos que se duermen, unidades de red que no responden, servicios que nadie pidió y opciones escondidas de Windows.
+
+**RunWindowsRun** nació arreglando un equipo real. Reúne en una sola ventana todo lo que funcionó: primero **diagnostica** qué está frenando tu PC y luego te deja **activar solo lo que quieras**, con interruptores claros y la opción de deshacerlo todo.
+
+Sin instaladores, sin anuncios y sin tocar las animaciones ni las transparencias que te gustan.
+
+<div align="center">
+<img src="docs/rendimiento.png" alt="RunWindowsRun - Ajustes de rendimiento" width="860">
 </div>
 
 ---
@@ -67,6 +80,7 @@ Recomendado: entra primero en **Diagnóstico → Analizar mi PC**, aplica los **
 RunWindowsRun/
 ├── RunWindowsRun.ps1     ← la aplicación (interfaz WPF + todos los ajustes)
 ├── RunWindowsRun.bat     ← lanzador con permisos de administrador
+├── docs/                 ← capturas
 ├── CHANGELOG.md
 └── LICENSE
 ```
@@ -89,6 +103,12 @@ La interfaz lo coloca sola en su sección.
 
 Úsalo bajo tu responsabilidad. Está pensado para equipos personales; en ordenadores de empresa consulta antes con tu departamento de IT.
 
+## 👤 Autor
+
+**Danny Medina Coronel** · [@dannymedinacoronel](https://github.com/dannymedinacoronel)
+
+Si te ha servido, deja una ⭐ en el repo.
+
 ## 📄 Licencia
 
-[MIT](LICENSE)
+[MIT](LICENSE) © 2026 Danny Medina Coronel
